@@ -1,3 +1,61 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import "tailwindcss";
+
+@theme {
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --color-bg: #FAF7F2;
+  --color-surface: #F2EDE4;
+  --color-border: #E0D5C5;
+  --color-text: #2C2C2C;
+  --color-muted: #7A7060;
+  --color-accent: #8A9E85;
+  --color-taupe: #C9B99A;
+
+  --text-xs:   clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem);
+  --text-sm:   clamp(0.875rem, 0.8rem  + 0.375vw, 1rem);
+  --text-base: clamp(1rem,     0.9rem  + 0.5vw,   1.125rem);
+  --text-lg:   clamp(1.125rem, 1rem    + 0.75vw,  1.375rem);
+  --text-xl:   clamp(1.5rem,   1.2rem  + 1.5vw,   2.25rem);
+  --text-2xl:  clamp(2rem,     1.5rem  + 2.5vw,   3.5rem);
+  --text-hero: clamp(3rem,     2rem    + 5vw,      8rem);
+
+  --ease-out:    cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --max-width: 1280px;
+  --gutter: clamp(1rem, 5vw, 3rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.6;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  line-height: 1.15;
+  margin: 0;
+}
+
+p { margin: 0; }
+
+img { display: block; max-width: 100%; }
+
+a { color: inherit; text-decoration: none; }
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}

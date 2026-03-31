@@ -1,0 +1,73 @@
+<section class="page-hero" aria-labelledby="services-heading">
+  <div class="container">
+    <p class="eyebrow" appScrollReveal>What We Offer</p>
+    <h1 id="services-heading" appScrollReveal [delay]="100">Sessions for every milestone</h1>
+    <p appScrollReveal [delay]="200">
+      Transparent pricing, no hidden fees. Every package includes professionally edited
+      images delivered via a private online gallery.
+    </p>
+  </div>
+</section>
+
+<section class="packages-section" aria-label="Service packages">
+  <div class="container">
+    <ul class="packages-grid" role="list">
+      @for (pkg of packages; track pkg.name; let i = $index) {
+        <li
+          class="package-card"
+          [class.highlighted]="pkg.highlight"
+          appScrollReveal
+          [delay]="(i % 3) * 100"
+        >
+          @if (pkg.highlight) {
+            <span class="popular-badge" aria-label="Most popular package">Most Popular</span>
+          }
+          <div class="package-header">
+            <h2>{{ pkg.name }}</h2>
+            <p class="duration">{{ pkg.duration }}</p>
+          </div>
+          <p class="price">
+            <span class="price-from">Starting from</span>
+            <strong>{{ pkg.startingFrom }}</strong>
+          </p>
+          <ul class="includes-list" aria-label="Package includes">
+            @for (item of pkg.includes; track item) {
+              <li>
+                <span aria-hidden="true">✓</span>
+                {{ item }}
+              </li>
+            }
+          </ul>
+          <div class="package-actions">
+            <a routerLink="/booking" class="btn btn-primary">Book Now</a>
+            <a routerLink="/contact" class="btn btn-ghost">Get a Quote</a>
+          </div>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<section class="addons-section" aria-labelledby="addons-heading">
+  <div class="container addons-inner" appScrollReveal>
+    <div>
+      <p class="eyebrow">Need something extra?</p>
+      <h2 id="addons-heading">Custom packages available</h2>
+      <p>
+        Every family is different. If none of our packages fit your vision,
+        reach out and we'll build something just for you.
+      </p>
+      <a routerLink="/contact" class="btn btn-primary">Talk to Us</a>
+    </div>
+    <div class="addons-list" aria-label="Available add-ons">
+      <h3>Popular add-ons</h3>
+      <ul role="list">
+        <li>Extra edited images — <span>R 80 / image</span></li>
+        <li>Rush delivery (48 hrs) — <span>R 500</span></li>
+        <li>Printed album (20 pages) — <span>from R 1 800</span></li>
+        <li>Canvas print (60×90cm) — <span>from R 950</span></li>
+        <li>Second photographer — <span>R 1 500</span></li>
+      </ul>
+    </div>
+  </div>
+</section>

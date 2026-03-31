@@ -1,0 +1,91 @@
+<section class="page-hero" aria-labelledby="about-heading">
+  <div class="container">
+    <p class="eyebrow" appScrollReveal>Our Story</p>
+    <h1 id="about-heading" appScrollReveal [delay]="100">Built on a love for real moments</h1>
+    <p appScrollReveal [delay]="200">
+      Captured Photography is a South African studio dedicated to preserving the milestones
+      that shape your family's story — from the very first breath to the biggest celebrations.
+    </p>
+  </div>
+</section>
+
+<!-- Mission -->
+<section class="mission-section" aria-labelledby="mission-heading">
+  <div class="container mission-inner">
+    <div class="mission-text" appScrollReveal>
+      <p class="eyebrow">Why we do this</p>
+      <h2 id="mission-heading">Photography is an act of love</h2>
+      <p>
+        We started Captured because we believe every family — regardless of size, shape,
+        or budget — deserves photographs they'll treasure for generations. We work slowly,
+        intentionally, and always with warmth.
+      </p>
+      <p>
+        Based in South Africa, we shoot both in our studio and on location across the country.
+        Whether it's a quiet newborn session at dawn or a full wedding day in the bush,
+        we show up ready to find the beauty in every moment.
+      </p>
+    </div>
+    <div class="mission-visual" aria-hidden="true">
+      <div class="visual-block visual-large"></div>
+      <div class="visual-block visual-small"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Values -->
+<section class="values-section" aria-labelledby="values-heading">
+  <div class="container">
+    <div class="section-header" appScrollReveal>
+      <p class="eyebrow">How we work</p>
+      <h2 id="values-heading">Our values</h2>
+    </div>
+    <ul class="values-grid" role="list">
+      @for (value of values; track value.title; let i = $index) {
+        <li appScrollReveal [delay]="i * 100">
+          <h3>{{ value.title }}</h3>
+          <p>{{ value.body }}</p>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<!-- Team -->
+<section class="team-section" aria-labelledby="team-heading">
+  <div class="container">
+    <div class="section-header" appScrollReveal>
+      <p class="eyebrow">The people behind the lens</p>
+      <h2 id="team-heading">Meet the team</h2>
+    </div>
+    <ul class="team-grid" role="list">
+      @for (member of team; track member.name; let i = $index) {
+        <li class="team-card" appScrollReveal [delay]="i * 120">
+          <div
+            class="team-photo"
+            [style.background]="member.placeholder"
+            role="img"
+            [attr.aria-label]="member.name + ' — ' + member.role"
+          ></div>
+          <div class="team-info">
+            <h3>{{ member.name }}</h3>
+            <p class="team-role">{{ member.role }}</p>
+            <p class="team-bio">{{ member.bio }}</p>
+          </div>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" aria-labelledby="about-cta-heading">
+  <div class="container cta-inner" appScrollReveal>
+    <p class="eyebrow">Let's work together</p>
+    <h2 id="about-cta-heading">Ready to book your session?</h2>
+    <div class="cta-actions">
+      <a routerLink="/booking" class="btn btn-primary">Book a Session</a>
+      <a routerLink="/contact" class="btn btn-outline">Get in Touch</a>
+    </div>
+  </div>
+</section>

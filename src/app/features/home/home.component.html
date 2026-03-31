@@ -1,0 +1,80 @@
+<!-- Hero -->
+<section class="hero" aria-label="Hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-content">
+    <p class="hero-eyebrow" appScrollReveal [delay]="100">Photography Studio</p>
+    <h1 appScrollReveal [delay]="200">
+      Every moment<br>
+      <em>deserves to last</em>
+    </h1>
+    <p class="hero-sub" appScrollReveal [delay]="300">
+      From newborns to weddings, we capture the milestones that define your story.
+      Based in South Africa, available for indoor and outdoor sessions.
+    </p>
+    <div class="hero-actions" appScrollReveal [delay]="400">
+      <a routerLink="/portfolio" class="btn btn-primary">View Our Work</a>
+      <a routerLink="/booking" class="btn btn-ghost">Book a Session</a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint" aria-hidden="true">
+    <span></span>
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="section categories-section" aria-labelledby="categories-heading">
+  <div class="container">
+    <div class="section-header" appScrollReveal>
+      <p class="eyebrow">What We Capture</p>
+      <h2 id="categories-heading">Every chapter of your life</h2>
+    </div>
+
+    <ul class="categories-grid" role="list">
+      @for (cat of categories; track cat.slug; let i = $index) {
+        <li appScrollReveal [delay]="i * 80">
+          <a [routerLink]="['/portfolio']" [queryParams]="{ category: cat.slug }" class="category-card">
+            <span class="category-icon" aria-hidden="true">{{ cat.icon }}</span>
+            <h3>{{ cat.label }}</h3>
+            <p>{{ cat.description }}</p>
+            <span class="category-link-hint">View gallery →</span>
+          </a>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<!-- Featured Work -->
+<section class="section featured-section" aria-labelledby="featured-heading">
+  <div class="featured-full-bleed">
+    <div class="container featured-inner">
+      <div class="featured-text" appScrollReveal>
+        <p class="eyebrow">Featured Work</p>
+        <h2 id="featured-heading">Moments we're proud of</h2>
+        <p>
+          Each session is approached with care, patience, and an eye for the
+          authentic emotion that makes your memories uniquely yours.
+        </p>
+        <a routerLink="/portfolio" class="btn btn-primary">Explore Portfolio</a>
+      </div>
+      <div class="featured-mosaic" aria-label="Sample photography work">
+        <div class="mosaic-item mosaic-large" aria-hidden="true"></div>
+        <div class="mosaic-item mosaic-small-top" aria-hidden="true"></div>
+        <div class="mosaic-item mosaic-small-bottom" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta-section" aria-labelledby="cta-heading">
+  <div class="container cta-inner" appScrollReveal>
+    <p class="eyebrow">Ready to begin?</p>
+    <h2 id="cta-heading">Let's create something beautiful together</h2>
+    <p>Get in touch for a personalised quote or book your session directly online.</p>
+    <div class="cta-actions">
+      <a routerLink="/booking" class="btn btn-primary">Book a Session</a>
+      <a routerLink="/contact" class="btn btn-outline">Get a Quote</a>
+    </div>
+  </div>
+</section>

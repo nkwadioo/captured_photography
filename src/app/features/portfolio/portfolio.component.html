@@ -1,0 +1,52 @@
+<section class="page-hero" aria-labelledby="portfolio-heading">
+  <div class="container">
+    <p class="eyebrow" appScrollReveal>Our Work</p>
+    <h1 id="portfolio-heading" appScrollReveal [delay]="100">A life in frames</h1>
+    <p appScrollReveal [delay]="200">
+      Browse our collection of captured moments across every milestone that matters.
+    </p>
+  </div>
+</section>
+
+<section class="gallery-section" aria-label="Photo gallery">
+  <div class="container">
+    <!-- Filter bar -->
+    <div class="filter-bar" role="group" aria-label="Filter gallery by category">
+      @for (f of filters; track f.slug) {
+        <button
+          class="filter-btn"
+          [class.active]="activeFilter() === f.slug"
+          [attr.aria-pressed]="activeFilter() === f.slug"
+          (click)="setFilter(f.slug)"
+        >
+          {{ f.label }}
+        </button>
+      }
+    </div>
+
+    <!-- Gallery grid -->
+    <ul class="gallery-grid" role="list" aria-live="polite" aria-label="Gallery items" appScrollReveal>
+      @for (item of filtered(); track item.id) {
+        <li
+          class="gallery-item"
+          [class.portrait]="item.aspectRatio === 'portrait'"
+          [class.landscape]="item.aspectRatio === 'landscape'"
+        >
+          <figure>
+            <div
+              class="gallery-placeholder"
+              [style.background]="item.placeholder"
+              role="img"
+              [attr.aria-label]="item.title"
+            ></div>
+            <figcaption>{{ item.title }}</figcaption>
+          </figure>
+        </li>
+      }
+    </ul>
+
+    @if (filtered().length === 0) {
+      <p class="empty-state" role="status">No photos in this category yet. Check back soon.</p>
+    }
+  </div>
+</section>
