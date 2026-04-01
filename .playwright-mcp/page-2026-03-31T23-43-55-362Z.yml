@@ -1,0 +1,198 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+    - navigation [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Captured" [ref=e10]:
+            - /url: ../
+            - img [ref=e13]
+            - paragraph [ref=e17]: Captured
+          - generic [ref=e18]:
+            - link "Work" [ref=e20] [cursor=pointer]:
+              - /url: ../work
+              - paragraph [ref=e22]: Work
+            - link "About" [ref=e24] [cursor=pointer]:
+              - /url: ../about
+              - paragraph [ref=e26]: About
+            - link "Blog" [ref=e28] [cursor=pointer]:
+              - /url: ../blog
+              - paragraph [ref=e30]: Blog
+            - link "Contact" [ref=e32] [cursor=pointer]:
+              - /url: ../contact
+              - paragraph [ref=e34]: Contact
+        - img [ref=e44]
+        - img [ref=e49]
+    - main [ref=e51]:
+      - generic [ref=e54]:
+        - img "Main Image" [ref=e56]
+        - generic [ref=e58]:
+          - paragraph [ref=e60]: Masego
+          - img [ref=e64]
+          - img [ref=e69]
+      - generic [ref=e71]:
+        - generic [ref=e73]:
+          - heading "Masego" [level=1] [ref=e75]
+          - paragraph [ref=e77]: Celebrating her second academic achievement, Masego’s graduation was a day filled with pride and joy. Her family stood beaming with admiration, and she shone brightly in a stunning yellow suit. We aimed to capture not just the milestone, but the elegance and strength she carried into this new chapter.
+        - generic [ref=e78]:
+          - img "Gallery Image" [ref=e82]
+          - img "Gallery Image" [ref=e86]
+          - img "Gallery Image" [ref=e90]
+          - img "Gallery Image" [ref=e94]
+        - generic [ref=e95]:
+          - generic [ref=e96]:
+            - paragraph [ref=e101]: Next
+            - generic [ref=e102]:
+              - paragraph [ref=e104]: "\"From tiny steps to big dreams, every moment is worth cherishing. 🌟 Captured Photography is here to freeze these precious milestones in time.\""
+              - link "View Project" [ref=e107] [cursor=pointer]:
+                - /url: ./mukhethwa
+                - paragraph [ref=e109]: View Project
+          - link "Preview Image Mukhethwa" [ref=e113]:
+            - /url: ./mukhethwa
+            - img "Preview Image" [ref=e116]
+            - generic [ref=e117]:
+              - heading "Mukhethwa" [level=3] [ref=e119]
+              - img [ref=e123]
+              - img [ref=e128]
+        - generic [ref=e132]:
+          - link "Instagram" [ref=e134] [cursor=pointer]:
+            - /url: https://www.instagram.com/captured_photography.inst?igsh=eXRubHY1ZXB4ZmQy
+            - paragraph [ref=e136]: Instagram
+            - generic [ref=e137]:
+              - img [ref=e140]
+              - img [ref=e145]
+          - link "Facebook" [ref=e149] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=100064092038125
+            - paragraph [ref=e151]: Facebook
+            - generic [ref=e152]:
+              - img [ref=e155]
+              - img [ref=e160]
+          - link "Tiktok" [ref=e164] [cursor=pointer]:
+            - /url: https://tiktok.com/@capturedphotography_sa
+            - paragraph [ref=e166]: Tiktok
+            - generic [ref=e167]:
+              - img [ref=e170]
+              - img [ref=e175]
+          - generic [ref=e179] [cursor=pointer]:
+            - paragraph [ref=e181]: Twitter
+            - generic [ref=e182]:
+              - img [ref=e185]
+              - img [ref=e190]
+        - generic [ref=e195]:
+          - link "Contact Us - Start your Own Journey" [ref=e197] [cursor=pointer]:
+            - /url: ../contact
+            - paragraph [ref=e199]: Contact Us - Start your Own Journey
+            - generic [ref=e200]:
+              - img [ref=e203]
+              - img [ref=e208]
+          - generic [ref=e211]:
+            - generic [ref=e213]:
+              - img "Ema" [ref=e216]
+              - generic [ref=e217]:
+                - heading "Captured Photography" [level=2] [ref=e219]
+                - paragraph [ref=e221]: Photography is the beauty of life captured
+            - generic [ref=e222]:
+              - generic [ref=e223]:
+                - heading "Pages" [level=3] [ref=e225]
+                - navigation [ref=e226]:
+                  - link "Home Home" [ref=e228] [cursor=pointer]:
+                    - /url: ../
+                    - generic [ref=e229]:
+                      - paragraph [ref=e231]: Home
+                      - paragraph [ref=e233]: Home
+                  - link "About About" [ref=e235] [cursor=pointer]:
+                    - /url: ../about
+                    - generic [ref=e236]:
+                      - paragraph [ref=e238]: About
+                      - paragraph [ref=e240]: About
+                  - link "Contact Contact" [ref=e242] [cursor=pointer]:
+                    - /url: ../contact
+                    - generic [ref=e243]:
+                      - paragraph [ref=e245]: Contact
+                      - paragraph [ref=e247]: Contact
+              - generic [ref=e248]:
+                - heading "CMS" [level=6] [ref=e250]
+                - generic [ref=e251]:
+                  - link "Work Work" [ref=e253] [cursor=pointer]:
+                    - /url: ../work
+                    - generic [ref=e254]:
+                      - paragraph [ref=e256]: Work
+                      - paragraph [ref=e258]: Work
+                  - link "Work Single Work Single" [ref=e260] [cursor=pointer]:
+                    - /url: ./masego
+                    - generic [ref=e261]:
+                      - paragraph [ref=e263]: Work Single
+                      - paragraph [ref=e265]: Work Single
+                  - link "Blog Blog" [ref=e267] [cursor=pointer]:
+                    - /url: ../blog
+                    - generic [ref=e268]:
+                      - paragraph [ref=e270]: Blog
+                      - paragraph [ref=e272]: Blog
+                  - link "Blog Single Blog Single" [ref=e274] [cursor=pointer]:
+                    - /url: ../blog/milestones-that-matter
+                    - generic [ref=e275]:
+                      - paragraph [ref=e277]: Blog Single
+                      - paragraph [ref=e279]: Blog Single
+              - generic [ref=e280]:
+                - heading "Utility" [level=6] [ref=e282]
+                - generic [ref=e283]:
+                  - link "404 404" [ref=e285] [cursor=pointer]:
+                    - /url: ../404
+                    - generic [ref=e286]:
+                      - paragraph [ref=e288]: "404"
+                      - paragraph [ref=e290]: "404"
+                  - link "Terms & Conditions Terms & Conditions" [ref=e292] [cursor=pointer]:
+                    - /url: ../terms-conditions
+                    - generic [ref=e293]:
+                      - paragraph [ref=e295]: Terms & Conditions
+                      - paragraph [ref=e297]: Terms & Conditions
+                  - link "Cookie Policy Cookie Policy" [ref=e299] [cursor=pointer]:
+                    - /url: ../cookie-policy
+                    - generic [ref=e300]:
+                      - paragraph [ref=e302]: Cookie Policy
+                      - paragraph [ref=e304]: Cookie Policy
+                  - link "Privacy Policy Privacy Policy" [ref=e306] [cursor=pointer]:
+                    - /url: ../priavacy-policy
+                    - generic [ref=e307]:
+                      - paragraph [ref=e309]: Privacy Policy
+                      - paragraph [ref=e311]: Privacy Policy
+            - paragraph [ref=e313]: Website By Designkey
+  - link "Create a free website with Framer, the website builder loved by startups, designers and agencies." [ref=e314] [cursor=pointer]:
+    - /url: https://www.framer.com
+    - paragraph [ref=e319]: Create a free website with Framer, the website builder loved by startups, designers and agencies.
+  - generic [ref=e328] [cursor=pointer]:
+    - generic "Edit Framer Content": Edit Content
+    - button "Edit Framer Content" [ref=e329]:
+      - img [ref=e330]
+  - iframe [ref=e332]:
+    - generic [active] [ref=f7e1]:
+      - generic [ref=f7e4]:
+        - img [ref=f7e6] [cursor=pointer]
+        - generic [ref=f7e10]:
+          - img "Framer Logo" [ref=f7e11]
+          - generic [ref=f7e12]:
+            - generic [ref=f7e13]: Edit Page
+            - paragraph [ref=f7e14]: Edit the page directly in the browser, without opening the app.
+        - generic [ref=f7e15]:
+          - button "Learn More" [ref=f7e17] [cursor=pointer]
+          - button "Continue" [ref=f7e19] [cursor=pointer]
+      - iframe [ref=f7e20]:
+        - generic [active]:
+          - main

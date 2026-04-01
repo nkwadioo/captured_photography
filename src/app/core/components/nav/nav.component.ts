@@ -14,7 +14,7 @@ interface NavLink {
     <header class="nav-header" [class.scrolled]="scrolled()">
       <div class="container nav-inner">
         <a routerLink="/" class="nav-logo" aria-label="Captured Photography — Home">
-          <span class="logo-text">Captured</span>
+          <span class="logo-text">Captured Photography</span>
         </a>
 
         <button
@@ -173,8 +173,9 @@ interface NavLink {
 })
 export class NavComponent {
   readonly links: NavLink[] = [
-    { label: 'Portfolio', path: '/portfolio' },
+    { label: 'Work', path: '/portfolio' },
     { label: 'Services', path: '/services' },
+    { label: 'Blog', path: '/blog' },
     { label: 'About', path: '/about' },
     { label: 'Contact', path: '/contact' },
   ];

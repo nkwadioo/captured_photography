@@ -1,0 +1,64 @@
+<section class="page-hero" aria-labelledby="blog-heading">
+  <div class="container">
+    <p class="eyebrow" appScrollReveal>Journal</p>
+    <h1 id="blog-heading" appScrollReveal [delay]="100">Stories behind the lens</h1>
+    <p appScrollReveal [delay]="200">
+      Photography tips, behind-the-scenes insights, and the stories of the people we've had the honour of capturing.
+    </p>
+  </div>
+</section>
+
+<!-- Featured post -->
+<section class="featured-post-section" aria-labelledby="featured-post-heading">
+  <div class="container">
+    <article class="featured-post" appScrollReveal aria-labelledby="featured-post-heading">
+      <div class="featured-post-image">
+        <img
+          [ngSrc]="featuredPost.img"
+          [alt]="featuredPost.imgAlt"
+          [width]="featuredPost.imgW"
+          [height]="featuredPost.imgH"
+          priority
+          sizes="(max-width: 900px) 100vw, 55vw"
+        />
+        <span class="post-tag new-tag">New</span>
+      </div>
+      <div class="featured-post-content">
+        <span class="post-tag">{{ featuredPost.tag }}</span>
+        <h2 id="featured-post-heading">{{ featuredPost.title }}</h2>
+        <p>{{ featuredPost.excerpt }}</p>
+        <span class="read-link" aria-hidden="true">Read →</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Post grid -->
+<section class="posts-section" aria-labelledby="posts-heading">
+  <div class="container">
+    <h2 id="posts-heading" class="sr-only">All journal posts</h2>
+    <ul class="posts-grid" role="list">
+      @for (post of remainingPosts; track post.title; let i = $index) {
+        <li appScrollReveal [delay]="(i % 3) * 80">
+          <article class="post-card" [attr.aria-labelledby]="'post-title-' + i">
+            <div class="post-image">
+              <img
+                [ngSrc]="post.img"
+                [alt]="post.imgAlt"
+                [width]="post.imgW"
+                [height]="post.imgH"
+                sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"
+              />
+            </div>
+            <div class="post-content">
+              <span class="post-tag">{{ post.tag }}</span>
+              <h3 [id]="'post-title-' + i">{{ post.title }}</h3>
+              <p>{{ post.excerpt }}</p>
+              <span class="read-link" aria-hidden="true">Read →</span>
+            </div>
+          </article>
+        </li>
+      }
+    </ul>
+  </div>
+</section>

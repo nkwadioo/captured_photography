@@ -1,0 +1,233 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+    - navigation [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Captured" [ref=e10]:
+            - /url: ./
+            - img [ref=e13]
+            - paragraph [ref=e17]: Captured
+          - generic [ref=e18]:
+            - link "Work" [ref=e20] [cursor=pointer]:
+              - /url: ./work
+              - paragraph [ref=e22]: Work
+            - link "About" [ref=e24] [cursor=pointer]:
+              - /url: ./about
+              - paragraph [ref=e26]: About
+            - link "Blog" [ref=e28] [cursor=pointer]:
+              - /url: ./blog
+              - paragraph [ref=e30]: Blog
+            - link "Contact" [ref=e32] [cursor=pointer]:
+              - /url: ./contact
+              - paragraph [ref=e34]: Contact
+        - img [ref=e44]
+        - img [ref=e49]
+    - main [ref=e51]:
+      - generic [ref=e55]:
+        - generic [ref=e57]:
+          - list [ref=e59]
+          - group "Slideshow pagination controls":
+            - generic:
+              - button "Previous" [ref=e60] [cursor=pointer]:
+                - img "Back Arrow" [ref=e61]
+              - button "Next" [ref=e62] [cursor=pointer]:
+                - img "Next Arrow" [ref=e63]
+            - generic [ref=e64]:
+              - button "Scroll to page 1" [ref=e65] [cursor=pointer]
+              - button "Scroll to page 2" [ref=e67] [cursor=pointer]
+              - button "Scroll to page 3" [ref=e69] [cursor=pointer]
+        - generic [ref=e72]:
+          - paragraph [ref=e74]: Moments
+          - img [ref=e78]
+          - img [ref=e83]
+      - generic [ref=e85]:
+        - link "Captured Photography Photography is the beauty of life captured Welcome to Captured Photography We are your memory-keepers. From graduation caps to wedding vows, baby bumps to birthday candles, we’re here to capture the moments that shape your story. Here at Captured Photography, we believe in growing with you—one season, one smile, one milestone at a time." [ref=e89]:
+          - /url: ./about
+          - generic [ref=e93]:
+            - heading "Captured Photography" [level=1] [ref=e95]
+            - paragraph [ref=e97]: Photography is the beauty of life captured
+          - paragraph [ref=e99]:
+            - emphasis [ref=e100]: Welcome to Captured Photography
+            - text: We are your memory-keepers.
+            - text: From graduation caps to wedding vows, baby bumps to birthday candles, we’re here to capture the
+            - text: moments that shape your story.
+            - text: Here at Captured Photography, we believe in growing with you—one season, one smile, one milestone
+            - text: at a time.
+          - img [ref=e103]
+        - generic [ref=e106]:
+          - generic [ref=e107]:
+            - heading "Explore our Sessions" [level=2] [ref=e109]
+            - img [ref=e112]
+          - link "View All" [ref=e117] [cursor=pointer]:
+            - /url: ./work
+            - paragraph [ref=e119]: View All
+        - generic [ref=e121]:
+          - link "Outdoor Sessions" [ref=e124]:
+            - /url: ./work/otshepegile
+            - generic [ref=e127]:
+              - heading "Outdoor Sessions" [level=3] [ref=e129]
+              - img [ref=e133]
+              - img [ref=e138]
+          - link "Studio Sessions" [ref=e142]:
+            - /url: ./work/otshepegile
+            - generic [ref=e145]:
+              - heading "Studio Sessions" [level=3] [ref=e147]
+              - img [ref=e151]
+              - img [ref=e156]
+          - link "Baby Milestone" [ref=e160]:
+            - /url: ./work/otshepegile
+            - generic [ref=e163]:
+              - heading "Baby Milestone" [level=3] [ref=e165]
+              - img [ref=e169]
+              - img [ref=e174]
+          - link "Maternity" [ref=e178]:
+            - /url: ./work/otshepegile
+            - generic [ref=e181]:
+              - heading "Maternity" [level=3] [ref=e183]
+              - img [ref=e187]
+              - img [ref=e192]
+          - link "Family Sessions" [ref=e196]:
+            - /url: ./work/otshepegile
+            - generic [ref=e199]:
+              - heading "Family Sessions" [level=3] [ref=e201]
+              - img [ref=e205]
+              - img [ref=e210]
+          - link "Weddings" [ref=e214]:
+            - /url: ./work/otshepegile
+            - generic [ref=e217]:
+              - heading "Weddings" [level=3] [ref=e219]
+              - img [ref=e223]
+              - img [ref=e228]
+          - link "Indoor Studio Sessions" [ref=e232]:
+            - /url: ./work/otshepegile
+            - generic [ref=e235]:
+              - heading "Indoor Studio Sessions" [level=3] [ref=e237]
+              - img [ref=e241]
+              - img [ref=e246]
+        - link "All Sessions" [ref=e250] [cursor=pointer]:
+          - /url: ./work
+          - paragraph [ref=e252]: All Sessions
+        - generic [ref=e255]:
+          - link "Instagram" [ref=e257] [cursor=pointer]:
+            - /url: https://www.instagram.com/captured_photography.inst?igsh=eXRubHY1ZXB4ZmQy
+            - paragraph [ref=e259]: Instagram
+            - generic [ref=e260]:
+              - img [ref=e263]
+              - img [ref=e268]
+          - link "Facebook" [ref=e272] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=100064092038125
+            - paragraph [ref=e274]: Facebook
+            - generic [ref=e275]:
+              - img [ref=e278]
+              - img [ref=e283]
+          - link "Tiktok" [ref=e287] [cursor=pointer]:
+            - /url: https://tiktok.com/@capturedphotography_sa
+            - paragraph [ref=e289]: Tiktok
+            - generic [ref=e290]:
+              - img [ref=e293]
+              - img [ref=e298]
+          - generic [ref=e302] [cursor=pointer]:
+            - paragraph [ref=e304]: Twitter
+            - generic [ref=e305]:
+              - img [ref=e308]
+              - img [ref=e313]
+        - generic [ref=e318]:
+          - link "Contact Us - Start your Own Journey" [ref=e320] [cursor=pointer]:
+            - /url: ./contact
+            - paragraph [ref=e322]: Contact Us - Start your Own Journey
+            - generic [ref=e323]:
+              - img [ref=e326]
+              - img [ref=e331]
+          - generic [ref=e334]:
+            - generic [ref=e336]:
+              - img "Ema" [ref=e339]
+              - generic [ref=e340]:
+                - heading "Captured Photography" [level=2] [ref=e342]
+                - paragraph [ref=e344]: Photography is the beauty of life captured
+            - generic [ref=e345]:
+              - generic [ref=e346]:
+                - heading "Pages" [level=3] [ref=e348]
+                - navigation [ref=e349]:
+                  - link "Home Home" [ref=e351] [cursor=pointer]:
+                    - /url: ./
+                    - generic [ref=e352]:
+                      - paragraph [ref=e354]: Home
+                      - paragraph [ref=e356]: Home
+                  - link "About About" [ref=e358] [cursor=pointer]:
+                    - /url: ./about
+                    - generic [ref=e359]:
+                      - paragraph [ref=e361]: About
+                      - paragraph [ref=e363]: About
+                  - link "Contact Contact" [ref=e365] [cursor=pointer]:
+                    - /url: ./contact
+                    - generic [ref=e366]:
+                      - paragraph [ref=e368]: Contact
+                      - paragraph [ref=e370]: Contact
+              - generic [ref=e371]:
+                - heading "CMS" [level=6] [ref=e373]
+                - generic [ref=e374]:
+                  - link "Work Work" [ref=e376] [cursor=pointer]:
+                    - /url: ./work
+                    - generic [ref=e377]:
+                      - paragraph [ref=e379]: Work
+                      - paragraph [ref=e381]: Work
+                  - link "Work Single Work Single" [ref=e383] [cursor=pointer]:
+                    - /url: ./work/masego
+                    - generic [ref=e384]:
+                      - paragraph [ref=e386]: Work Single
+                      - paragraph [ref=e388]: Work Single
+                  - link "Blog Blog" [ref=e390] [cursor=pointer]:
+                    - /url: ./blog
+                    - generic [ref=e391]:
+                      - paragraph [ref=e393]: Blog
+                      - paragraph [ref=e395]: Blog
+                  - link "Blog Single Blog Single" [ref=e397] [cursor=pointer]:
+                    - /url: ./blog/milestones-that-matter
+                    - generic [ref=e398]:
+                      - paragraph [ref=e400]: Blog Single
+                      - paragraph [ref=e402]: Blog Single
+              - generic [ref=e403]:
+                - heading "Utility" [level=6] [ref=e405]
+                - generic [ref=e406]:
+                  - link "404 404" [ref=e408] [cursor=pointer]:
+                    - /url: ./404
+                    - generic [ref=e409]:
+                      - paragraph [ref=e411]: "404"
+                      - paragraph [ref=e413]: "404"
+                  - link "Terms & Conditions Terms & Conditions" [ref=e415] [cursor=pointer]:
+                    - /url: ./terms-conditions
+                    - generic [ref=e416]:
+                      - paragraph [ref=e418]: Terms & Conditions
+                      - paragraph [ref=e420]: Terms & Conditions
+                  - link "Cookie Policy Cookie Policy" [ref=e422] [cursor=pointer]:
+                    - /url: ./cookie-policy
+                    - generic [ref=e423]:
+                      - paragraph [ref=e425]: Cookie Policy
+                      - paragraph [ref=e427]: Cookie Policy
+                  - link "Privacy Policy Privacy Policy" [ref=e429] [cursor=pointer]:
+                    - /url: ./priavacy-policy
+                    - generic [ref=e430]:
+                      - paragraph [ref=e432]: Privacy Policy
+                      - paragraph [ref=e434]: Privacy Policy
+            - paragraph [ref=e436]: Website By Designkey
+  - link "Create a free website with Framer, the website builder loved by startups, designers and agencies." [ref=e437] [cursor=pointer]:
+    - /url: https://www.framer.com
+    - paragraph [ref=e442]: Create a free website with Framer, the website builder loved by startups, designers and agencies.

@@ -10,7 +10,6 @@
 
 <section class="gallery-section" aria-label="Photo gallery">
   <div class="container">
-    <!-- Filter bar -->
     <div class="filter-bar" role="group" aria-label="Filter gallery by category">
       @for (f of filters; track f.slug) {
         <button
@@ -18,13 +17,10 @@
           [class.active]="activeFilter() === f.slug"
           [attr.aria-pressed]="activeFilter() === f.slug"
           (click)="setFilter(f.slug)"
-        >
-          {{ f.label }}
-        </button>
+        >{{ f.label }}</button>
       }
     </div>
 
-    <!-- Gallery grid -->
     <ul class="gallery-grid" role="list" aria-live="polite" aria-label="Gallery items" appScrollReveal>
       @for (item of filtered(); track item.id) {
         <li
@@ -33,12 +29,13 @@
           [class.landscape]="item.aspectRatio === 'landscape'"
         >
           <figure>
-            <div
-              class="gallery-placeholder"
-              [style.background]="item.placeholder"
-              role="img"
-              [attr.aria-label]="item.title"
-            ></div>
+            <img
+              [ngSrc]="item.src"
+              [alt]="item.title"
+              [width]="item.w"
+              [height]="item.h"
+              sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"
+            />
             <figcaption>{{ item.title }}</figcaption>
           </figure>
         </li>

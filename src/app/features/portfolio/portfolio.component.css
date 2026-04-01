@@ -86,11 +86,22 @@
 }
 
 /* Heights drive the masonry rhythm */
-.gallery-item.portrait  .gallery-placeholder { height: 420px; }
-.gallery-item.square    .gallery-placeholder { height: 300px; }
-.gallery-item.landscape .gallery-placeholder { height: 220px; }
+.gallery-item figure {
+  margin: 0;
+  overflow: hidden;
+}
 
-.gallery-item:hover .gallery-placeholder {
+.gallery-item img {
+  width: 100%;
+  display: block;
+  transition: transform 0.5s var(--ease-out);
+}
+
+.gallery-item.portrait  img { height: 420px; object-fit: cover; }
+.gallery-item.square    img { height: 300px; object-fit: cover; }
+.gallery-item.landscape img { height: 220px; object-fit: cover; }
+
+.gallery-item:hover img {
   transform: scale(1.03);
 }
 
@@ -115,7 +126,7 @@ figcaption {
 
 @media (max-width: 600px) {
   .gallery-grid { columns: 1; }
-  .gallery-item.portrait  .gallery-placeholder,
-  .gallery-item.landscape .gallery-placeholder,
-  .gallery-item.square    .gallery-placeholder { height: 280px; }
+  .gallery-item.portrait  img,
+  .gallery-item.landscape img,
+  .gallery-item.square    img { height: 280px; }
 }

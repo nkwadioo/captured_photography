@@ -1,8 +1,8 @@
-import { ChangeDetectionStrategy, Component, computed, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, signal, inject } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
-import { inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { map } from 'rxjs';
+import { NgOptimizedImage } from '@angular/common';
 import { ScrollRevealDirective } from '../../core/directives/scroll-reveal.directive';
 
 export interface GalleryItem {
@@ -10,37 +10,40 @@ export interface GalleryItem {
   category: string;
   title: string;
   aspectRatio: 'portrait' | 'landscape' | 'square';
-  placeholder: string;
+  src: string;
+  w: number;
+  h: number;
 }
 
 const GALLERY: GalleryItem[] = [
-  { id: 1,  category: 'newborn',     title: 'Newborn serenity',        aspectRatio: 'portrait',   placeholder: '#C9B99A' },
-  { id: 2,  category: 'wedding',     title: 'Golden hour vows',        aspectRatio: 'landscape',  placeholder: '#D4C5A9' },
-  { id: 3,  category: 'family',      title: 'Sunday afternoon',        aspectRatio: 'square',     placeholder: '#B8C4B1' },
-  { id: 4,  category: 'graduation',  title: 'Cap and gown',            aspectRatio: 'portrait',   placeholder: '#C2BAA8' },
-  { id: 5,  category: 'baby-shower', title: 'Expecting joy',           aspectRatio: 'landscape',  placeholder: '#D9D0C0' },
-  { id: 6,  category: 'milestones',  title: 'First steps',             aspectRatio: 'square',     placeholder: '#A8B8A3' },
-  { id: 7,  category: 'wedding',     title: 'First dance',             aspectRatio: 'portrait',   placeholder: '#BFB09A' },
-  { id: 8,  category: 'newborn',     title: 'Tiny hands',              aspectRatio: 'square',     placeholder: '#CBBFA8' },
-  { id: 9,  category: 'family',      title: 'Outdoor adventure',       aspectRatio: 'landscape',  placeholder: '#9EAF99' },
-  { id: 10, category: 'graduation',  title: 'The big day',             aspectRatio: 'landscape',  placeholder: '#C8BCA8' },
-  { id: 11, category: 'baby-shower', title: 'Surrounded by love',      aspectRatio: 'portrait',   placeholder: '#D2C8B5' },
-  { id: 12, category: 'milestones',  title: 'Birthday magic',          aspectRatio: 'square',     placeholder: '#B5C2AF' },
+  { id: 1,  category: 'outdoor',    title: 'Outdoor family session',      aspectRatio: 'landscape', src: 'work-mofenyi-main.jpg',  w: 4131, h: 3456 },
+  { id: 2,  category: 'graduation', title: 'Masego — graduation day',     aspectRatio: 'portrait',  src: 'work-masego-main.jpg',   w: 3456, h: 5184 },
+  { id: 3,  category: 'studio',     title: 'Lebo — celebration session',  aspectRatio: 'landscape', src: 'work-lebo-main.jpg',     w: 4937, h: 3291 },
+  { id: 4,  category: 'outdoor',    title: 'Mofenyi — outdoor portrait',  aspectRatio: 'portrait',  src: 'work-mofenyi-01.jpg',    w: 3456, h: 4838 },
+  { id: 5,  category: 'graduation', title: 'Masego — family pride',       aspectRatio: 'landscape', src: 'work-masego-01.jpg',     w: 4963, h: 3456 },
+  { id: 6,  category: 'studio',     title: 'Lebo — portrait',             aspectRatio: 'portrait',  src: 'work-lebo-01.jpg',       w: 3456, h: 5184 },
+  { id: 7,  category: 'outdoor',    title: 'Mofenyi — landscape',         aspectRatio: 'landscape', src: 'work-mofenyi-02.jpg',    w: 5184, h: 3456 },
+  { id: 8,  category: 'graduation', title: 'Masego — yellow suit',        aspectRatio: 'portrait',  src: 'work-masego-02.jpg',     w: 3456, h: 5184 },
+  { id: 9,  category: 'studio',     title: 'Lebo — studio portrait',      aspectRatio: 'portrait',  src: 'work-lebo-02.jpg',       w: 3456, h: 4999 },
+  { id: 10, category: 'graduation', title: 'Masego — cap and gown',       aspectRatio: 'portrait',  src: 'work-masego-03.jpg',     w: 3456, h: 5184 },
+  { id: 11, category: 'studio',     title: 'Lebo — full length',          aspectRatio: 'portrait',  src: 'work-lebo-03.jpg',       w: 2887, h: 4457 },
+  { id: 12, category: 'studio',     title: 'Lebo — outdoor light',        aspectRatio: 'landscape', src: 'work-lebo-04.jpg',       w: 4886, h: 3257 },
 ];
 
 const FILTERS = [
-  { label: 'All',          slug: 'all' },
-  { label: 'Newborns',     slug: 'newborn' },
-  { label: 'Baby Showers', slug: 'baby-shower' },
-  { label: 'Milestones',   slug: 'milestones' },
-  { label: 'Graduations',  slug: 'graduation' },
-  { label: 'Weddings',     slug: 'wedding' },
-  { label: 'Family',       slug: 'family' },
+  { label: 'All',         slug: 'all' },
+  { label: 'Outdoor',     slug: 'outdoor' },
+  { label: 'Studio',      slug: 'studio' },
+  { label: 'Graduations', slug: 'graduation' },
+  { label: 'Maternity',   slug: 'maternity' },
+  { label: 'Family',      slug: 'family' },
+  { label: 'Weddings',    slug: 'wedding' },
+  { label: 'Milestones',  slug: 'milestones' },
 ];
 
 @Component({
   selector: 'app-portfolio',
-  imports: [ScrollRevealDirective],
+  imports: [ScrollRevealDirective, NgOptimizedImage],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './portfolio.component.html',
   styleUrl: './portfolio.component.css',

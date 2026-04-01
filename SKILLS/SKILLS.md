@@ -137,3 +137,4 @@ Strategy: warm analogous palette — cream base, taupe mid-tones, charcoal text,
 Before finalising any component ask: **"Would this stop someone scrolling on Dribbble?"**
 If not, push harder on: font sizing, colour commitment, layout asymmetry,
 or a single entrance animation that earns a double-take.
+ 

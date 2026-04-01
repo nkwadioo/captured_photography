@@ -3,8 +3,8 @@
     <p class="eyebrow" appScrollReveal>Our Story</p>
     <h1 id="about-heading" appScrollReveal [delay]="100">Built on a love for real moments</h1>
     <p appScrollReveal [delay]="200">
-      Captured Photography is a South African studio dedicated to preserving the milestones
-      that shape your family's story — from the very first breath to the biggest celebrations.
+      Captured Photography is built on connection — real people, real memories,
+      and the stories that make life beautiful.
     </p>
   </div>
 </section>
@@ -13,22 +13,56 @@
 <section class="mission-section" aria-labelledby="mission-heading">
   <div class="container mission-inner">
     <div class="mission-text" appScrollReveal>
-      <p class="eyebrow">Why we do this</p>
+      <p class="eyebrow">Behind the Lens</p>
       <h2 id="mission-heading">Photography is an act of love</h2>
       <p>
-        We started Captured because we believe every family — regardless of size, shape,
-        or budget — deserves photographs they'll treasure for generations. We work slowly,
-        intentionally, and always with warmth.
+        At Captured Photography, our lens is focused on people — on real stories,
+        deep connections, and life as it happens. What sets us apart is our commitment
+        to being there, not just for a single shoot, but for every chapter of your journey.
       </p>
       <p>
-        Based in South Africa, we shoot both in our studio and on location across the country.
-        Whether it's a quiet newborn session at dawn or a full wedding day in the bush,
-        we show up ready to find the beauty in every moment.
+        We're here when you graduate, when you fall in love, when you say "I do",
+        when your belly grows round with new life, and when you hold your baby in your arms.
+        We believe that great photography isn't just about lighting and poses — it's about
+        trust, relationship, and the privilege of walking beside you as your story unfolds.
       </p>
     </div>
-    <div class="mission-visual" aria-hidden="true">
-      <div class="visual-block visual-large"></div>
-      <div class="visual-block visual-small"></div>
+    <div class="mission-image" appScrollReveal [delay]="150">
+      <img
+        ngSrc="about-main.jpg"
+        alt="Captured Photography — behind the lens"
+        width="4000"
+        height="6000"
+        sizes="(max-width: 900px) 100vw, 45vw"
+      />
+    </div>
+  </div>
+</section>
+
+<!-- Our Story -->
+<section class="story-section" aria-labelledby="story-heading">
+  <div class="container story-inner" appScrollReveal>
+    <p class="eyebrow">Our Story</p>
+    <h2 id="story-heading">Where it all began</h2>
+    <div class="story-body">
+      <p>
+        Captured Photography was born from a love that started long before any of us
+        picked up a camera professionally. Growing up, we watched our parents document
+        everyday life — our dad with a video camera in hand, and our mom snapping photos
+        at birthday parties, school concerts, and family moments.
+      </p>
+      <p>
+        Without knowing it, they were preserving memories that we now treasure deeply.
+        That quiet, consistent storytelling shaped the way we see photography today:
+        not just as a service, but as a way to honour life as it unfolds.
+      </p>
+      <p>
+        Now, years later, that same spirit drives everything we do at Captured Photography.
+        Based in Ga-Rankuwa, Pretoria, we walk with you through life's milestones —
+        graduations, engagements, weddings, maternity, newborns, first birthdays,
+        and family milestones. Every chapter matters, and we're honoured to help you
+        preserve it with honesty and heart.
+      </p>
     </div>
   </div>
 </section>
@@ -60,17 +94,11 @@
     </div>
     <ul class="team-grid" role="list">
       @for (member of team; track member.name; let i = $index) {
-        <li class="team-card" appScrollReveal [delay]="i * 120">
-          <div
-            class="team-photo"
-            [style.background]="member.placeholder"
-            role="img"
-            [attr.aria-label]="member.name + ' — ' + member.role"
-          ></div>
+        <li class="team-card" appScrollReveal [delay]="i * 100">
+          <div class="team-photo" aria-hidden="true"></div>
           <div class="team-info">
             <h3>{{ member.name }}</h3>
             <p class="team-role">{{ member.role }}</p>
-            <p class="team-bio">{{ member.bio }}</p>
           </div>
         </li>
       }

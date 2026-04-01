@@ -9,14 +9,15 @@ import { RouterLink } from '@angular/router';
     <footer class="site-footer" role="contentinfo">
       <div class="container footer-inner">
         <div class="footer-brand">
-          <span class="logo-text">Captured</span>
-          <p>Preserving your most precious moments, one frame at a time.</p>
+          <span class="logo-text">Captured Photography</span>
+          <p>We are your memory-keepers. From graduation caps to wedding vows, baby bumps to birthday candles — one season, one smile, one milestone at a time.</p>
         </div>
 
         <nav aria-label="Footer navigation">
           <ul role="list">
-            <li><a routerLink="/portfolio">Portfolio</a></li>
+            <li><a routerLink="/portfolio">Work</a></li>
             <li><a routerLink="/services">Services</a></li>
+            <li><a routerLink="/blog">Blog</a></li>
             <li><a routerLink="/booking">Book a Session</a></li>
             <li><a routerLink="/about">About</a></li>
             <li><a routerLink="/contact">Contact</a></li>
@@ -24,7 +25,22 @@ import { RouterLink } from '@angular/router';
         </nav>
 
         <div class="footer-contact">
-          <p><a href="mailto:hello@capturedphotography.co.za">hello&#64;capturedphotography.co.za</a></p>
+          <p>
+            <a
+              href="https://maps.google.com/?q=9613+Zone+17+Heights+Ga-Rankuwa+Pretoria+0208"
+              target="_blank"
+              rel="noopener"
+              class="footer-address"
+              aria-label="Open studio location in Google Maps"
+            >
+              9613, Zone 17 (Heights), Ga-Rankuwa, Pretoria, 0208 ↗
+            </a>
+          </p>
+          <p>
+            <a href="https://www.instagram.com/captured_photography.inst" target="_blank" rel="noopener">Instagram</a> ·
+            <a href="https://www.facebook.com/profile.php?id=100064092038125" target="_blank" rel="noopener">Facebook</a> ·
+            <a href="https://tiktok.com/@capturedphotography_sa" target="_blank" rel="noopener">TikTok</a>
+          </p>
           <p>Available Mon – Sat, 8am – 6pm</p>
         </div>
       </div>
@@ -95,7 +111,15 @@ import { RouterLink } from '@angular/router';
       transition: color 0.2s;
     }
 
-    .footer-contact a:hover { color: var(--color-bg); }
+    .footer-address {
+      color: var(--color-taupe);
+      font-size: var(--text-sm);
+      line-height: 1.6;
+      transition: color 0.2s;
+    }
+
+    .footer-contact a:hover,
+    .footer-address:hover { color: var(--color-bg); }
 
     .footer-bottom {
       padding-block: 1.25rem;

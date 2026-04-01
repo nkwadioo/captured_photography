@@ -1,0 +1,218 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+    - navigation [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Photography Captured" [ref=e10] [cursor=pointer]:
+            - /url: ./
+            - img [ref=e13]
+            - generic [ref=e15]:
+              - paragraph [ref=e17]: Photography
+              - paragraph [ref=e19]: Captured
+          - generic [ref=e20]:
+            - link "Work Work" [ref=e22] [cursor=pointer]:
+              - /url: ./work
+              - paragraph [ref=e24]: Work
+              - paragraph [ref=e26]: Work
+            - link "About About" [ref=e28] [cursor=pointer]:
+              - /url: ./about
+              - paragraph [ref=e30]: About
+              - paragraph [ref=e32]: About
+            - link "Blog Blog" [ref=e34] [cursor=pointer]:
+              - /url: ./blog
+              - paragraph [ref=e36]: Blog
+              - paragraph [ref=e38]: Blog
+            - link "Contact Contact" [ref=e40] [cursor=pointer]:
+              - /url: ./contact
+              - paragraph [ref=e42]: Contact
+              - paragraph [ref=e44]: Contact
+        - img [ref=e54]
+        - img [ref=e59]
+    - main [ref=e61]:
+      - generic [ref=e64]:
+        - img "Contact" [ref=e66]
+        - generic [ref=e67]:
+          - paragraph [ref=e69]: Our Studio
+          - img [ref=e73]
+          - img [ref=e78]
+      - generic [ref=e80]:
+        - generic [ref=e81]:
+          - generic [ref=e82]:
+            - heading "Let's Talk" [level=1] [ref=e84]
+            - generic [ref=e85]:
+              - generic [ref=e86]:
+                - textbox "Your Full Name" [ref=e88]
+                - textbox "Your Email address" [ref=e90]
+              - generic [ref=e91]:
+                - textbox "Your location" [ref=e93]
+                - textbox "Session Location" [ref=e95]
+              - generic [ref=e96]:
+                - textbox [ref=e98]:
+                  - /placeholder: Contact Number
+                - combobox [ref=e101]:
+                  - option "Is your date flexible?" [disabled] [selected]
+                  - option "Yes"
+                  - option "No"
+              - generic [ref=e102]:
+                - combobox [ref=e105]:
+                  - option "Session Type" [disabled] [selected]
+                  - option "Weddings"
+                  - option "Family Portraits"
+                  - option "Maternity"
+                  - option "Baby Milestones"
+                  - option "Indoor Studio sessions"
+                  - option "Outdoor Sessions"
+                - textbox "Contact Number" [ref=e107]
+              - combobox [ref=e110]:
+                - option "How did you hear about us?" [disabled] [selected]
+                - option "Instagram"
+                - option "Facebook"
+                - option "Google Search"
+                - option "Website"
+                - option "Word of Mouth / Referral"
+                - option "Friend or Family Recommendation"
+                - option "Repeat Client"
+                - option "Photography Event or Workshop"
+                - option "WhatsApp Status / Broadcast"
+                - option "Online Advertisement"
+                - option "Community Group (e.g., Facebook Groups / WhatsApp Groups)"
+                - option "Other"
+              - textbox "Why do you think we would be the right studio to capture this moment for you?" [ref=e112]
+              - button "Send Message" [ref=e115] [cursor=pointer]:
+                - paragraph [ref=e117]: Send Message
+          - generic [ref=e118]:
+            - generic [ref=e119]:
+              - generic [ref=e120]:
+                - heading "Captured Photography" [level=2] [ref=e122]
+                - generic [ref=e123]:
+                  - paragraph [ref=e125]: 9613, Zone 17 (Heights), Ga-Rankuwa, Pretoria, 0208
+                  - link "Get Direction" [ref=e128] [cursor=pointer]:
+                    - /url: https://www.google.com/maps/place/25%C2%B034'22.2%22S+27%C2%B059'32.2%22E/@-25.5728398,27.973811,15z/data=!3m1!4b1!4m13!1m8!3m7!1s0x1ebfcd963386e085:0x41827f507a00c402!2sGa-Rankuwa!3b1!8m2!3d-25.586417!4d27.987581!16zL20vMDU5eGRx!3m3!8m2!3d-25.572841!4d27.992265?entry=ttu&g_ep=EgoyMDI1MTExMC4wIKXMDSoASAFQAw%3D%3D
+                    - paragraph [ref=e130]: Get Direction
+                    - generic [ref=e131]:
+                      - img [ref=e134]
+                      - img [ref=e139]
+              - img "Studio" [ref=e144]
+            - generic [ref=e145]:
+              - link "Instagram" [ref=e148] [cursor=pointer]:
+                - /url: https://www.instagram.com/captured_photography.inst?igsh=eXRubHY1ZXB4ZmQy
+                - paragraph [ref=e150]: Instagram
+                - generic [ref=e151]:
+                  - img [ref=e154]
+                  - img [ref=e159]
+              - link "Tiktok" [ref=e164] [cursor=pointer]:
+                - /url: https://tiktok.com/@capturedphotography_sa
+                - paragraph [ref=e166]: Tiktok
+                - generic [ref=e167]:
+                  - img [ref=e170]
+                  - img [ref=e175]
+              - link "Facebook" [ref=e180] [cursor=pointer]:
+                - /url: https://www.facebook.com/profile.php?id=100064092038125
+                - paragraph [ref=e182]: Facebook
+                - generic [ref=e183]:
+                  - img [ref=e186]
+                  - img [ref=e191]
+              - generic [ref=e196] [cursor=pointer]:
+                - paragraph [ref=e198]: Twitter
+                - generic [ref=e199]:
+                  - img [ref=e202]
+                  - img [ref=e207]
+        - generic [ref=e213]:
+          - generic [ref=e215]:
+            - img "Ema" [ref=e218]
+            - generic [ref=e219]:
+              - heading "Captured Photography" [level=2] [ref=e221]
+              - paragraph [ref=e223]: Photography is the beauty of life captured
+          - generic [ref=e224]:
+            - generic [ref=e225]:
+              - heading "Pages" [level=3] [ref=e227]
+              - navigation [ref=e228]:
+                - link "Home Home" [ref=e230] [cursor=pointer]:
+                  - /url: ./
+                  - generic [ref=e231]:
+                    - paragraph [ref=e233]: Home
+                    - paragraph [ref=e235]: Home
+                - link "About About" [ref=e237] [cursor=pointer]:
+                  - /url: ./about
+                  - generic [ref=e238]:
+                    - paragraph [ref=e240]: About
+                    - paragraph [ref=e242]: About
+                - link "Contact Contact" [ref=e244] [cursor=pointer]:
+                  - /url: ./contact
+                  - generic [ref=e245]:
+                    - paragraph [ref=e247]: Contact
+                    - paragraph [ref=e249]: Contact
+            - generic [ref=e250]:
+              - heading "CMS" [level=6] [ref=e252]
+              - generic [ref=e253]:
+                - link "Work Work" [ref=e255] [cursor=pointer]:
+                  - /url: ./work
+                  - generic [ref=e256]:
+                    - paragraph [ref=e258]: Work
+                    - paragraph [ref=e260]: Work
+                - link "Work Single Work Single" [ref=e262] [cursor=pointer]:
+                  - /url: ./work/masego
+                  - generic [ref=e263]:
+                    - paragraph [ref=e265]: Work Single
+                    - paragraph [ref=e267]: Work Single
+                - link "Blog Blog" [ref=e269] [cursor=pointer]:
+                  - /url: ./blog
+                  - generic [ref=e270]:
+                    - paragraph [ref=e272]: Blog
+                    - paragraph [ref=e274]: Blog
+                - link "Blog Single Blog Single" [ref=e276] [cursor=pointer]:
+                  - /url: ./blog/milestones-that-matter
+                  - generic [ref=e277]:
+                    - paragraph [ref=e279]: Blog Single
+                    - paragraph [ref=e281]: Blog Single
+            - generic [ref=e282]:
+              - heading "Utility" [level=6] [ref=e284]
+              - generic [ref=e285]:
+                - link "404 404" [ref=e287] [cursor=pointer]:
+                  - /url: ./404
+                  - generic [ref=e288]:
+                    - paragraph [ref=e290]: "404"
+                    - paragraph [ref=e292]: "404"
+                - link "Terms & Conditions Terms & Conditions" [ref=e294] [cursor=pointer]:
+                  - /url: ./terms-conditions
+                  - generic [ref=e295]:
+                    - paragraph [ref=e297]: Terms & Conditions
+                    - paragraph [ref=e299]: Terms & Conditions
+                - link "Cookie Policy Cookie Policy" [ref=e301] [cursor=pointer]:
+                  - /url: ./cookie-policy
+                  - generic [ref=e302]:
+                    - paragraph [ref=e304]: Cookie Policy
+                    - paragraph [ref=e306]: Cookie Policy
+                - link "Privacy Policy Privacy Policy" [ref=e308] [cursor=pointer]:
+                  - /url: ./priavacy-policy
+                  - generic [ref=e309]:
+                    - paragraph [ref=e311]: Privacy Policy
+                    - paragraph [ref=e313]: Privacy Policy
+          - paragraph [ref=e315]: Website By Designkey
+  - link "Create a free website with Framer, the website builder loved by startups, designers and agencies." [ref=e316] [cursor=pointer]:
+    - /url: https://www.framer.com
+    - paragraph [ref=e321]: Create a free website with Framer, the website builder loved by startups, designers and agencies.
+  - generic [ref=e331] [cursor=pointer]:
+    - generic "Edit Framer Content": Edit Content
+    - button "Edit Framer Content" [ref=e332]:
+      - img [ref=e333]
+  - iframe [ref=e335]:
+    

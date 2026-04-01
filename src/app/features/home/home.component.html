@@ -1,31 +1,91 @@
-<!-- Hero -->
-<section class="hero" aria-label="Hero">
-  <div class="hero-bg" aria-hidden="true"></div>
+<!-- Hero Slideshow -->
+<section class="hero" aria-label="Hero slideshow" aria-roledescription="carousel">
+  <div class="hero-slides" aria-live="polite">
+    @for (slide of slides; track slide.src; let i = $index) {
+      <div
+        class="hero-slide"
+        [class.active]="activeSlide() === i"
+        [attr.aria-hidden]="activeSlide() !== i"
+      >
+        <img
+          [ngSrc]="slide.src"
+          [alt]="slide.alt"
+          fill
+          sizes="100vw"
+        />
+      </div>
+    }
+  </div>
+
+  <div class="hero-overlay" aria-hidden="true"></div>
+
   <div class="container hero-content">
-    <p class="hero-eyebrow" appScrollReveal [delay]="100">Photography Studio</p>
+    <p class="hero-eyebrow" appScrollReveal [delay]="100">Ga-Rankuwa, Pretoria</p>
     <h1 appScrollReveal [delay]="200">
-      Every moment<br>
-      <em>deserves to last</em>
+      We are your<br>
+      <em>memory-keepers</em>
     </h1>
     <p class="hero-sub" appScrollReveal [delay]="300">
-      From newborns to weddings, we capture the milestones that define your story.
-      Based in South Africa, available for indoor and outdoor sessions.
+      From graduation caps to wedding vows, baby bumps to birthday candles —
+      we're here to capture the moments that shape your story.
     </p>
     <div class="hero-actions" appScrollReveal [delay]="400">
       <a routerLink="/portfolio" class="btn btn-primary">View Our Work</a>
-      <a routerLink="/booking" class="btn btn-ghost">Book a Session</a>
+      <a routerLink="/contact" class="btn btn-ghost">Start Your Journey</a>
     </div>
   </div>
-  <div class="hero-scroll-hint" aria-hidden="true">
-    <span></span>
+
+  <div class="hero-controls" aria-label="Slideshow controls">
+    <button class="slide-btn" (click)="prevSlide()" aria-label="Previous slide">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <div class="slide-dots" role="group" aria-label="Slide indicators">
+      @for (slide of slides; track slide.src; let i = $index) {
+        <button
+          class="dot"
+          [class.active]="activeSlide() === i"
+          (click)="goToSlide(i)"
+          [attr.aria-label]="'Go to slide ' + (i + 1)"
+          [attr.aria-current]="activeSlide() === i ? 'true' : null"
+        ></button>
+      }
+    </div>
+    <button class="slide-btn" (click)="nextSlide()" aria-label="Next slide">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
   </div>
 </section>
 
-<!-- Categories -->
+<!-- Intro -->
+<section class="section intro-section" aria-labelledby="intro-heading">
+  <div class="container intro-inner">
+    <div class="intro-text" appScrollReveal>
+      <p class="eyebrow">Welcome to Captured Photography</p>
+      <h2 id="intro-heading">Photography is the beauty of life captured</h2>
+      <p>
+        Here at Captured Photography, we believe in growing with you — one season,
+        one smile, one milestone at a time. We're not just booking a session;
+        you're beginning a relationship.
+      </p>
+      <a routerLink="/about" class="btn btn-primary">Our Story</a>
+    </div>
+    <div class="intro-image" appScrollReveal [delay]="150">
+      <img
+        ngSrc="about-main.jpg"
+        alt="Captured Photography team — behind the lens"
+        width="4000"
+        height="6000"
+        sizes="(max-width: 900px) 100vw, 50vw"
+      />
+    </div>
+  </div>
+</section>
+
+<!-- Session Categories -->
 <section class="section categories-section" aria-labelledby="categories-heading">
   <div class="container">
     <div class="section-header" appScrollReveal>
-      <p class="eyebrow">What We Capture</p>
+      <p class="eyebrow">Explore our Sessions</p>
       <h2 id="categories-heading">Every chapter of your life</h2>
     </div>
 
@@ -33,18 +93,32 @@
       @for (cat of categories; track cat.slug; let i = $index) {
         <li appScrollReveal [delay]="i * 80">
           <a [routerLink]="['/portfolio']" [queryParams]="{ category: cat.slug }" class="category-card">
-            <span class="category-icon" aria-hidden="true">{{ cat.icon }}</span>
-            <h3>{{ cat.label }}</h3>
-            <p>{{ cat.description }}</p>
-            <span class="category-link-hint">View gallery →</span>
+            <div class="category-img-wrap">
+              <img
+                [ngSrc]="cat.img"
+                [alt]="cat.imgAlt"
+                [width]="cat.imgW"
+                [height]="cat.imgH"
+                sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"
+              />
+            </div>
+            <div class="category-info">
+              <h3>{{ cat.label }}</h3>
+              <p>{{ cat.description }}</p>
+              <span class="category-link-hint" aria-hidden="true">View gallery →</span>
+            </div>
           </a>
         </li>
       }
     </ul>
+
+    <div class="categories-cta" appScrollReveal>
+      <a routerLink="/portfolio" class="btn btn-primary">All Sessions</a>
+    </div>
   </div>
 </section>
 
-<!-- Featured Work -->
+<!-- Featured Work mosaic -->
 <section class="section featured-section" aria-labelledby="featured-heading">
   <div class="featured-full-bleed">
     <div class="container featured-inner">
@@ -57,10 +131,18 @@
         </p>
         <a routerLink="/portfolio" class="btn btn-primary">Explore Portfolio</a>
       </div>
-      <div class="featured-mosaic" aria-label="Sample photography work">
-        <div class="mosaic-item mosaic-large" aria-hidden="true"></div>
-        <div class="mosaic-item mosaic-small-top" aria-hidden="true"></div>
-        <div class="mosaic-item mosaic-small-bottom" aria-hidden="true"></div>
+      <div class="featured-mosaic" appScrollReveal [delay]="150">
+        <div class="mosaic-large">
+          <img ngSrc="work-lebo-02.jpg" alt="Lebo — celebration portrait" width="3456" height="4999" sizes="40vw" />
+        </div>
+        <div class="mosaic-col">
+          <div class="mosaic-small">
+            <img ngSrc="work-masego-03.jpg" alt="Masego — graduation portrait" width="3456" height="5184" sizes="20vw" />
+          </div>
+          <div class="mosaic-small">
+            <img ngSrc="work-mofenyi-02.jpg" alt="Mofenyi — outdoor family session" width="5184" height="3456" sizes="20vw" />
+          </div>
+        </div>
       </div>
     </div>
   </div>

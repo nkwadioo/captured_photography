@@ -1,9 +1,9 @@
 <section class="page-hero" aria-labelledby="contact-heading">
   <div class="container">
     <p class="eyebrow" appScrollReveal>Get in Touch</p>
-    <h1 id="contact-heading" appScrollReveal [delay]="100">Let's talk about your session</h1>
+    <h1 id="contact-heading" appScrollReveal [delay]="100">Let's Talk</h1>
     <p appScrollReveal [delay]="200">
-      Have a question or want a personalised quote? We'd love to hear from you.
+      Ready to start your journey? Fill in the form and we'll be in touch within 24 hours.
     </p>
   </div>
 </section>
@@ -11,43 +11,48 @@
 <section class="contact-section" aria-label="Contact information and form">
   <div class="container contact-layout">
 
-    <!-- Contact details -->
     <aside class="contact-details" appScrollReveal aria-label="Contact details">
+      <div class="studio-image">
+        <img
+          ngSrc="contact-studio.webp"
+          alt="Captured Photography studio"
+          width="1365"
+          height="2048"
+          sizes="(max-width: 900px) 100vw, 30vw"
+        />
+      </div>
+
       <div class="detail-block">
-        <h2>Contact details</h2>
+        <h2>Our Studio</h2>
         <ul class="detail-list" role="list">
           <li>
-            <span class="detail-label">Email</span>
-            <a href="mailto:hello@capturedphotography.co.za">hello&#64;capturedphotography.co.za</a>
-          </li>
-          <li>
-            <span class="detail-label">Phone</span>
-            <a href="tel:+27000000000">+27 (0) 00 000 0000</a>
-          </li>
-          <li>
-            <span class="detail-label">Studio</span>
-            <address>123 Memory Lane, Johannesburg, South Africa</address>
+            <span class="detail-label">Address</span>
+            <a
+              href="https://maps.google.com/?q=9613+Zone+17+Heights+Ga-Rankuwa+Pretoria+0208"
+              target="_blank"
+              rel="noopener"
+              aria-label="Open studio location in Google Maps"
+            >
+              <address>9613, Zone 17 (Heights)<br>Ga-Rankuwa, Pretoria, 0208</address>
+              <span class="maps-hint">Open in Maps →</span>
+            </a>
           </li>
           <li>
             <span class="detail-label">Hours</span>
             <p>Monday – Saturday<br>8:00am – 6:00pm</p>
           </li>
+          <li>
+            <span class="detail-label">Social</span>
+            <div class="social-links">
+              <a href="https://www.instagram.com/captured_photography.inst" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+              <a href="https://www.facebook.com/profile.php?id=100064092038125" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+              <a href="https://tiktok.com/@capturedphotography_sa" target="_blank" rel="noopener" aria-label="TikTok">TikTok</a>
+            </div>
+          </li>
         </ul>
-      </div>
-
-      <div class="detail-block">
-        <h3>Response time</h3>
-        <p>We aim to respond to all enquiries within <strong>24 hours</strong> on business days.</p>
-      </div>
-
-      <div class="detail-block">
-        <h3>Ready to book?</h3>
-        <p>If you already know what you need, skip the form and go straight to booking.</p>
-        <a href="/booking" class="btn btn-primary">Book a Session</a>
       </div>
     </aside>
 
-    <!-- Contact form -->
     <div class="form-wrapper" appScrollReveal [delay]="150">
       @if (submitState() === 'success') {
         <div class="success-message" role="alert" aria-live="polite">
@@ -56,37 +61,21 @@
           <p>Thanks for reaching out. We'll get back to you within 24 hours.</p>
         </div>
       } @else {
-        <form
-          [formGroup]="form"
-          (ngSubmit)="submit()"
-          novalidate
-          aria-label="Contact and quotation form"
-        >
+        <form [formGroup]="form" (ngSubmit)="submit()" novalidate aria-label="Contact form">
+
           <div class="form-row">
             <div class="form-field">
               <label for="name">Full name <span aria-hidden="true">*</span></label>
-              <input
-                id="name"
-                type="text"
-                formControlName="name"
-                autocomplete="name"
-                [attr.aria-invalid]="isInvalid('name')"
-                aria-required="true"
-              />
+              <input id="name" type="text" formControlName="name" autocomplete="name"
+                [attr.aria-invalid]="isInvalid('name')" aria-required="true" />
               @if (isInvalid('name')) {
                 <span class="field-error" role="alert">Full name is required.</span>
               }
             </div>
             <div class="form-field">
               <label for="email">Email address <span aria-hidden="true">*</span></label>
-              <input
-                id="email"
-                type="email"
-                formControlName="email"
-                autocomplete="email"
-                [attr.aria-invalid]="isInvalid('email')"
-                aria-required="true"
-              />
+              <input id="email" type="email" formControlName="email" autocomplete="email"
+                [attr.aria-invalid]="isInvalid('email')" aria-required="true" />
               @if (isInvalid('email')) {
                 <span class="field-error" role="alert">A valid email address is required.</span>
               }
@@ -95,59 +84,52 @@
 
           <div class="form-row">
             <div class="form-field">
-              <label for="phone">Phone number <span class="optional">(optional)</span></label>
-              <input
-                id="phone"
-                type="tel"
-                formControlName="phone"
-                autocomplete="tel"
-              />
+              <label for="phone">Phone <span class="optional">(optional)</span></label>
+              <input id="phone" type="tel" formControlName="phone" autocomplete="tel" />
             </div>
             <div class="form-field">
-              <label for="enquiryType">Enquiry type <span aria-hidden="true">*</span></label>
-              <select
-                id="enquiryType"
-                formControlName="enquiryType"
-                [attr.aria-invalid]="isInvalid('enquiryType')"
-                aria-required="true"
-              >
-                <option value="" disabled>Select enquiry type</option>
-                @for (type of enquiryTypes; track type) {
+              <label for="sessionType">Session type <span aria-hidden="true">*</span></label>
+              <select id="sessionType" formControlName="sessionType"
+                [attr.aria-invalid]="isInvalid('sessionType')" aria-required="true">
+                <option value="" disabled>Select a session type</option>
+                @for (type of sessionTypes; track type) {
                   <option [value]="type">{{ type }}</option>
                 }
               </select>
-              @if (isInvalid('enquiryType')) {
-                <span class="field-error" role="alert">Please select an enquiry type.</span>
+              @if (isInvalid('sessionType')) {
+                <span class="field-error" role="alert">Please select a session type.</span>
               }
             </div>
           </div>
 
           <div class="form-field">
+            <label for="referral">How did you hear about us? <span aria-hidden="true">*</span></label>
+            <select id="referral" formControlName="referral"
+              [attr.aria-invalid]="isInvalid('referral')" aria-required="true">
+              <option value="" disabled>Select an option</option>
+              @for (src of referralSources; track src) {
+                <option [value]="src">{{ src }}</option>
+              }
+            </select>
+            @if (isInvalid('referral')) {
+              <span class="field-error" role="alert">Please let us know how you found us.</span>
+            }
+          </div>
+
+          <div class="form-field">
             <label for="message">Message <span aria-hidden="true">*</span></label>
-            <textarea
-              id="message"
-              formControlName="message"
-              rows="6"
-              placeholder="Tell us about your vision, the occasion, preferred dates, or any questions you have…"
-              [attr.aria-invalid]="isInvalid('message')"
-              aria-required="true"
-            ></textarea>
+            <textarea id="message" formControlName="message" rows="5"
+              placeholder="Tell us about your vision, preferred dates, or any questions…"
+              [attr.aria-invalid]="isInvalid('message')" aria-required="true"></textarea>
             @if (isInvalid('message')) {
               <span class="field-error" role="alert">Please enter a message (at least 10 characters).</span>
             }
           </div>
 
-          <button
-            type="submit"
-            class="btn-submit"
+          <button type="submit" class="btn-submit"
             [disabled]="submitState() === 'submitting'"
-            [attr.aria-busy]="submitState() === 'submitting'"
-          >
-            @if (submitState() === 'submitting') {
-              Sending…
-            } @else {
-              Send Message
-            }
+            [attr.aria-busy]="submitState() === 'submitting'">
+            @if (submitState() === 'submitting') { Sending… } @else { Send Message }
           </button>
         </form>
       }
