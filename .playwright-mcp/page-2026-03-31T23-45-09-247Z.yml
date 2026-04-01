@@ -1,0 +1,249 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+    - navigation [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Photography Captured" [ref=e10] [cursor=pointer]:
+            - /url: ./
+            - img [ref=e13]
+            - generic [ref=e15]:
+              - paragraph [ref=e17]: Photography
+              - paragraph [ref=e19]: Captured
+          - generic [ref=e20]:
+            - link "Work Work" [ref=e22] [cursor=pointer]:
+              - /url: ./work
+              - paragraph [ref=e24]: Work
+              - paragraph [ref=e26]: Work
+            - link "About About" [ref=e28] [cursor=pointer]:
+              - /url: ./about
+              - paragraph [ref=e30]: About
+              - paragraph [ref=e32]: About
+            - link "Blog Blog" [ref=e34] [cursor=pointer]:
+              - /url: ./blog
+              - paragraph [ref=e36]: Blog
+              - paragraph [ref=e38]: Blog
+            - link "Contact Contact" [ref=e40] [cursor=pointer]:
+              - /url: ./contact
+              - paragraph [ref=e42]: Contact
+              - paragraph [ref=e44]: Contact
+        - img [ref=e54]
+        - img [ref=e59]
+    - main [ref=e61]:
+      - generic [ref=e64]:
+        - img "About" [ref=e66]
+        - generic [ref=e68]:
+          - paragraph [ref=e70]: Ema Hanssen
+          - img [ref=e74]
+          - img [ref=e79]
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - img "About" [ref=e87]
+              - generic [ref=e88]:
+                - heading "Captured Photography" [level=1] [ref=e90]
+                - paragraph [ref=e92]: Photography is the beauty of life captured
+            - paragraph [ref=e94]: Captured Photography is built on connection—real people, real memories, and the stories that make life beautiful. Here, you’re not just booking a session; you’re beginning a relationship. We walk with you through life’s milestones, offering photography services for graduations, engagements, weddings, maternity, newborns, first birthdays, and family milestones. Every chapter matters, and we’re honored to help you preserve it with honesty and heart.
+          - generic [ref=e95]:
+            - link "Instagram" [ref=e98] [cursor=pointer]:
+              - /url: https://www.instagram.com/captured_photography.inst?igsh=eXRubHY1ZXB4ZmQy
+              - paragraph [ref=e100]: Instagram
+              - generic [ref=e101]:
+                - img [ref=e104]
+                - img [ref=e109]
+            - link "Tiktok" [ref=e114] [cursor=pointer]:
+              - /url: https://tiktok.com/@capturedphotography_sa
+              - paragraph [ref=e116]: Tiktok
+              - generic [ref=e117]:
+                - img [ref=e120]
+                - img [ref=e125]
+            - link "Facebook" [ref=e130] [cursor=pointer]:
+              - /url: https://www.facebook.com/profile.php?id=100064092038125
+              - paragraph [ref=e132]: Facebook
+              - generic [ref=e133]:
+                - img [ref=e136]
+                - img [ref=e141]
+            - generic [ref=e146] [cursor=pointer]:
+              - paragraph [ref=e148]: Twitter
+              - generic [ref=e149]:
+                - img [ref=e152]
+                - img [ref=e157]
+            - link "Contact Us" [ref=e162] [cursor=pointer]:
+              - /url: ./contact
+              - paragraph [ref=e164]: Contact Us
+              - generic [ref=e165]:
+                - img [ref=e168]
+                - img [ref=e173]
+        - generic [ref=e176]:
+          - heading "BEHIND THE LENS" [level=2] [ref=e178]
+          - paragraph [ref=e180]:
+            - text: At Captured Photography, our lens is focused on people—on real stories, deep connections, and life as it happens.
+            - text: What sets us apart is our commitment to being there, not just for a single shoot, but for every chapter of your journey. We’re here when you graduate, when you fall in love, when you say “I do”, when your belly grows round with new life, and when you hold your baby in your arms. We believe that great photography isn’t just about lighting and poses—it’s about trust, relationship, and the privilege of walking beside you as your story unfolds.
+            - strong [ref=e181]: Our goal is simple
+            - text: ": to build lasting connections and create timeless images that feel like home. Whether it’s your first session or your fifth, we are honored to capture the moments that matter most."
+        - generic [ref=e182]:
+          - generic [ref=e183]:
+            - heading "OUR STORY" [level=2] [ref=e185]
+            - generic [ref=e186]:
+              - paragraph [ref=e187]: Captured Photography was born from a love that started long before any of us picked up a camera professionally.
+              - paragraph [ref=e188]:
+                - text: Growing up, we watched our parents document everyday life—our dad with a video camera in hand, and our mom snapping photos at birthday parties, school concert, and family moments. Without knowing it, they were preserving memories that we now treasure deeply.
+                - text: "That quiet, consistent storytelling shaped the way we see photography today: not just as a service, but as a way to honor life as it unfolds. Now, years later, that same spirit lives on in our work. What began as a shared passion in our family has become a space where we help others preserve their own stories—milestone by milestone."
+              - paragraph [ref=e189]: We’ve had clients who started with us for their graduation and now trust us to photograph their children’s milestones—and that’s exactly the journey we hope to walk with each person who steps in front of our lens.
+          - generic [ref=e190]:
+            - heading "THE TEAM" [level=2] [ref=e192]
+            - paragraph [ref=e194]:
+              - text: We’re a sibling team raised on memories—literally.
+              - text: Our love for photography was passed down from our parents, who always had a camera in hand. Today, we’ve turned that legacy into a studio rooted in family, trust, and storytelling.
+              - text: We each bring something different to the lens—but what we share is a deep respect for people, their stories, and the privilege of capturing life as it happens.
+          - generic [ref=e195]:
+            - link "Letlotlo" [ref=e198] [cursor=pointer]:
+              - /url: ./work/:q6wyKlkO2
+              - generic [ref=e201]:
+                - heading "Letlotlo" [level=3] [ref=e203]
+                - img [ref=e207]
+                - img [ref=e212]
+            - link "Tlotli" [ref=e216] [cursor=pointer]:
+              - /url: ./work/:q6wyKlkO2
+              - generic [ref=e219]:
+                - heading "Tlotli" [level=3] [ref=e221]
+                - img [ref=e225]
+                - img [ref=e230]
+            - link "Tshego" [ref=e234] [cursor=pointer]:
+              - /url: ./work/:q6wyKlkO2
+              - generic [ref=e237]:
+                - heading "Tshego" [level=3] [ref=e239]
+                - img [ref=e243]
+                - img [ref=e248]
+            - link "Yvonne" [ref=e252] [cursor=pointer]:
+              - /url: ./work/:q6wyKlkO2
+              - generic [ref=e255]:
+                - heading "Yvonne" [level=3] [ref=e257]
+                - img [ref=e261]
+                - img [ref=e266]
+        - generic [ref=e268]:
+          - generic [ref=e269]:
+            - paragraph [ref=e271]: Explore Our Work
+            - img [ref=e274]
+          - link "View All" [ref=e279] [cursor=pointer]:
+            - /url: ./work
+            - paragraph [ref=e281]: View All
+        - generic [ref=e285]:
+          - link "Contact Us - Start your Own Journey" [ref=e287] [cursor=pointer]:
+            - /url: ./contact
+            - paragraph [ref=e289]: Contact Us - Start your Own Journey
+            - generic [ref=e290]:
+              - img [ref=e293]
+              - img [ref=e298]
+          - generic [ref=e301]:
+            - generic [ref=e303]:
+              - img "Ema" [ref=e306]
+              - generic [ref=e307]:
+                - heading "Captured Photography" [level=2] [ref=e309]
+                - paragraph [ref=e311]: Photography is the beauty of life captured
+            - generic [ref=e312]:
+              - generic [ref=e313]:
+                - heading "Pages" [level=3] [ref=e315]
+                - navigation [ref=e316]:
+                  - link "Home Home" [ref=e318] [cursor=pointer]:
+                    - /url: ./
+                    - generic [ref=e319]:
+                      - paragraph [ref=e321]: Home
+                      - paragraph [ref=e323]: Home
+                  - link "About About" [ref=e325] [cursor=pointer]:
+                    - /url: ./about
+                    - generic [ref=e326]:
+                      - paragraph [ref=e328]: About
+                      - paragraph [ref=e330]: About
+                  - link "Contact Contact" [ref=e332] [cursor=pointer]:
+                    - /url: ./contact
+                    - generic [ref=e333]:
+                      - paragraph [ref=e335]: Contact
+                      - paragraph [ref=e337]: Contact
+              - generic [ref=e338]:
+                - heading "CMS" [level=6] [ref=e340]
+                - generic [ref=e341]:
+                  - link "Work Work" [ref=e343] [cursor=pointer]:
+                    - /url: ./work
+                    - generic [ref=e344]:
+                      - paragraph [ref=e346]: Work
+                      - paragraph [ref=e348]: Work
+                  - link "Work Single Work Single" [ref=e350] [cursor=pointer]:
+                    - /url: ./work/masego
+                    - generic [ref=e351]:
+                      - paragraph [ref=e353]: Work Single
+                      - paragraph [ref=e355]: Work Single
+                  - link "Blog Blog" [ref=e357] [cursor=pointer]:
+                    - /url: ./blog
+                    - generic [ref=e358]:
+                      - paragraph [ref=e360]: Blog
+                      - paragraph [ref=e362]: Blog
+                  - link "Blog Single Blog Single" [ref=e364] [cursor=pointer]:
+                    - /url: ./blog/milestones-that-matter
+                    - generic [ref=e365]:
+                      - paragraph [ref=e367]: Blog Single
+                      - paragraph [ref=e369]: Blog Single
+              - generic [ref=e370]:
+                - heading "Utility" [level=6] [ref=e372]
+                - generic [ref=e373]:
+                  - link "404 404" [ref=e375] [cursor=pointer]:
+                    - /url: ./404
+                    - generic [ref=e376]:
+                      - paragraph [ref=e378]: "404"
+                      - paragraph [ref=e380]: "404"
+                  - link "Terms & Conditions Terms & Conditions" [ref=e382] [cursor=pointer]:
+                    - /url: ./terms-conditions
+                    - generic [ref=e383]:
+                      - paragraph [ref=e385]: Terms & Conditions
+                      - paragraph [ref=e387]: Terms & Conditions
+                  - link "Cookie Policy Cookie Policy" [ref=e389] [cursor=pointer]:
+                    - /url: ./cookie-policy
+                    - generic [ref=e390]:
+                      - paragraph [ref=e392]: Cookie Policy
+                      - paragraph [ref=e394]: Cookie Policy
+                  - link "Privacy Policy Privacy Policy" [ref=e396] [cursor=pointer]:
+                    - /url: ./priavacy-policy
+                    - generic [ref=e397]:
+                      - paragraph [ref=e399]: Privacy Policy
+                      - paragraph [ref=e401]: Privacy Policy
+            - paragraph [ref=e403]: Website By Designkey
+  - link "Create a free website with Framer, the website builder loved by startups, designers and agencies." [ref=e404] [cursor=pointer]:
+    - /url: https://www.framer.com
+    - paragraph [ref=e409]: Create a free website with Framer, the website builder loved by startups, designers and agencies.
+  - generic [ref=e418] [cursor=pointer]:
+    - generic "Edit Framer Content": Edit Content
+    - button "Edit Framer Content" [ref=e419]:
+      - img [ref=e420]
+  - iframe [ref=e422]:
+    - generic [active] [ref=f11e1]:
+      - generic [ref=f11e4]:
+        - img [ref=f11e6] [cursor=pointer]
+        - generic [ref=f11e10]:
+          - img "Framer Logo" [ref=f11e11]
+          - generic [ref=f11e12]:
+            - generic [ref=f11e13]: Edit Page
+            - paragraph [ref=f11e14]: Edit the page directly in the browser, without opening the app.
+        - generic [ref=f11e15]:
+          - button "Learn More" [ref=f11e17] [cursor=pointer]
+          - button "Continue" [ref=f11e19] [cursor=pointer]
+      - iframe [ref=f11e20]:
+        - generic [active]:
+          - main

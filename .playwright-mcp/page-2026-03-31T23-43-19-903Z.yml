@@ -1,0 +1,5 @@
+- generic [active]:
+  - generic:
+    - link "Create a free website with Framer, the website builder loved by startups, designers and agencies.":
+      - /url: https://www.framer.com
+      - paragraph [ref=e1] [cursor=pointer]: Create a free website with Framer, the website builder loved by startups, designers and agencies.

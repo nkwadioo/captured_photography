@@ -1,0 +1,149 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+        - generic:
+          - generic:
+            - generic:
+              - img
+    - navigation [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Captured" [ref=e10]:
+            - /url: ./
+            - img [ref=e13]
+            - paragraph [ref=e17]: Captured
+          - generic [ref=e18]:
+            - link "Work" [ref=e20] [cursor=pointer]:
+              - /url: ./work
+              - paragraph [ref=e22]: Work
+            - link "About" [ref=e24] [cursor=pointer]:
+              - /url: ./about
+              - paragraph [ref=e26]: About
+            - link "Blog" [ref=e28] [cursor=pointer]:
+              - /url: ./blog
+              - paragraph [ref=e30]: Blog
+            - link "Contact" [ref=e32] [cursor=pointer]:
+              - /url: ./contact
+              - paragraph [ref=e34]: Contact
+        - img [ref=e44]
+        - img [ref=e49]
+    - main [ref=e51]:
+      - generic [ref=e54]:
+        - generic [ref=e60]:
+          - paragraph [ref=e62]: Outdoor Sessions
+          - img [ref=e66]
+          - img [ref=e71]
+        - generic [ref=e73]:
+          - generic [ref=e74]:
+            - heading "Outdoor Sessions" [level=1] [ref=e77]
+            - paragraph [ref=e80]: My work captures authentic moments. From portraits to landscapes, I create visually striking images that resonate deeply.
+          - generic [ref=e81]:
+            - generic [ref=e82]:
+              - heading "Outdoor Sessions" [level=2] [ref=e89]
+              - heading "Studio Sessions" [level=2] [ref=e100]
+              - heading "Baby Milestone" [level=2] [ref=e111]
+              - heading "Maternity" [level=2] [ref=e122]
+              - heading "Family Sessions" [level=2] [ref=e133]
+              - heading "Weddings" [level=2] [ref=e144]
+              - heading "Indoor Studio Sessions" [level=2] [ref=e155]
+            - generic [ref=e161]:
+              - link "Contact Us - Start your Own Journey" [ref=e163] [cursor=pointer]:
+                - /url: ./contact
+                - paragraph [ref=e165]: Contact Us - Start your Own Journey
+                - generic [ref=e166]:
+                  - img [ref=e169]
+                  - img [ref=e174]
+              - generic [ref=e177]:
+                - generic [ref=e179]:
+                  - img "Ema" [ref=e182]
+                  - generic [ref=e183]:
+                    - heading "Captured Photography" [level=2] [ref=e185]
+                    - paragraph [ref=e187]: Photography is the beauty of life captured
+                - generic [ref=e188]:
+                  - generic [ref=e189]:
+                    - heading "Pages" [level=3] [ref=e191]
+                    - navigation [ref=e192]:
+                      - link "Home Home" [ref=e194] [cursor=pointer]:
+                        - /url: ./
+                        - generic [ref=e195]:
+                          - paragraph [ref=e197]: Home
+                          - paragraph [ref=e199]: Home
+                      - link "About About" [ref=e201] [cursor=pointer]:
+                        - /url: ./about
+                        - generic [ref=e202]:
+                          - paragraph [ref=e204]: About
+                          - paragraph [ref=e206]: About
+                      - link "Contact Contact" [ref=e208] [cursor=pointer]:
+                        - /url: ./contact
+                        - generic [ref=e209]:
+                          - paragraph [ref=e211]: Contact
+                          - paragraph [ref=e213]: Contact
+                  - generic [ref=e214]:
+                    - heading "CMS" [level=6] [ref=e216]
+                    - generic [ref=e217]:
+                      - link "Work Work" [ref=e219] [cursor=pointer]:
+                        - /url: ./work
+                        - generic [ref=e220]:
+                          - paragraph [ref=e222]: Work
+                          - paragraph [ref=e224]: Work
+                      - link "Work Single Work Single" [ref=e226] [cursor=pointer]:
+                        - /url: ./work/masego
+                        - generic [ref=e227]:
+                          - paragraph [ref=e229]: Work Single
+                          - paragraph [ref=e231]: Work Single
+                      - link "Blog Blog" [ref=e233] [cursor=pointer]:
+                        - /url: ./blog
+                        - generic [ref=e234]:
+                          - paragraph [ref=e236]: Blog
+                          - paragraph [ref=e238]: Blog
+                      - link "Blog Single Blog Single" [ref=e240] [cursor=pointer]:
+                        - /url: ./blog/milestones-that-matter
+                        - generic [ref=e241]:
+                          - paragraph [ref=e243]: Blog Single
+                          - paragraph [ref=e245]: Blog Single
+                  - generic [ref=e246]:
+                    - heading "Utility" [level=6] [ref=e248]
+                    - generic [ref=e249]:
+                      - link "404 404" [ref=e251] [cursor=pointer]:
+                        - /url: ./404
+                        - generic [ref=e252]:
+                          - paragraph [ref=e254]: "404"
+                          - paragraph [ref=e256]: "404"
+                      - link "Terms & Conditions Terms & Conditions" [ref=e258] [cursor=pointer]:
+                        - /url: ./terms-conditions
+                        - generic [ref=e259]:
+                          - paragraph [ref=e261]: Terms & Conditions
+                          - paragraph [ref=e263]: Terms & Conditions
+                      - link "Cookie Policy Cookie Policy" [ref=e265] [cursor=pointer]:
+                        - /url: ./cookie-policy
+                        - generic [ref=e266]:
+                          - paragraph [ref=e268]: Cookie Policy
+                          - paragraph [ref=e270]: Cookie Policy
+                      - link "Privacy Policy Privacy Policy" [ref=e272] [cursor=pointer]:
+                        - /url: ./priavacy-policy
+                        - generic [ref=e273]:
+                          - paragraph [ref=e275]: Privacy Policy
+                          - paragraph [ref=e277]: Privacy Policy
+                - paragraph [ref=e279]: Website By Designkey
+  - link "Create a free website with Framer, the website builder loved by startups, designers and agencies." [ref=e280] [cursor=pointer]:
+    - /url: https://www.framer.com
+    - paragraph [ref=e285]: Create a free website with Framer, the website builder loved by startups, designers and agencies.
+  - generic [ref=e294] [cursor=pointer]:
+    - generic "Edit Framer Content": Edit Content
+    - button "Edit Framer Content" [ref=e295]:
+      - img [ref=e296]
+  - iframe [ref=e298]:
+    
